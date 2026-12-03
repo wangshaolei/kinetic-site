@@ -63,7 +63,7 @@ UI = {
         "cta_privacy": "100% Local Privacy",
         "pill_1": "<strong>109</strong> Exercises",
         "pill_2": "<strong>0</strong> Cloud Uploads",
-        "pill_3": "<strong>$6.88</strong> One-Time PRO",
+        "pill_3": "<strong>$5.88</strong> One-Time PRO",
         "hero_chip": "AI Mode · On-Device",
         "fb_left": '<span class="num">14+3</span> AI Count & Hold',
         "fb_right": '<span class="num">30</span> Day Plans',
@@ -131,7 +131,7 @@ UI = {
         "cta_privacy": "查看隐私政策",
         "pill_1": "<strong>109</strong> 个动作",
         "pill_2": "<strong>0</strong> 画面上传",
-        "pill_3": "<strong>$6.88</strong> 一次买断",
+        "pill_3": "<strong>$5.88</strong> 一次买断",
         "hero_chip": "AI 模式 · 本地运行",
         "fb_left": '<span class="num">14+3</span> AI 计数 / 计时',
         "fb_right": '<span class="num">30</span> 天进阶计划',
@@ -199,7 +199,7 @@ UI = {
         "cta_privacy": "查看隱私權政策",
         "pill_1": "<strong>109</strong> 個動作",
         "pill_2": "<strong>0</strong> 畫面不上傳",
-        "pill_3": "<strong>$6.88</strong> 一次買斷",
+        "pill_3": "<strong>$5.88</strong> 一次買斷",
         "hero_chip": "AI 模式 · 本機執行",
         "fb_left": '<span class="num">14+3</span> AI 計數 / 計時',
         "fb_right": '<span class="num">30</span> 天進階計畫',
@@ -458,7 +458,7 @@ def build_home(lang: str) -> str:
           <h3>{t["c6_t"]}</h3>
           <p style="max-width:740px;">{t["c6_p"]}</p>
           <div class="price-row">
-            <span class="num">US$6.88</span>
+            <span class="num">US$5.88</span>
             <span style="opacity:.86;font-weight:700;">{t["c6_price_sub"]}</span>
           </div>
         </article>
